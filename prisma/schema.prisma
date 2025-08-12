@@ -1,0 +1,53 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model Vendor {
+  id              Int              @id @default(autoincrement())
+  name            String           @unique
+  searchableName  String?
+  transactions    Transaction[]
+  patterns        VendorPattern[]
+}
+
+model Transaction {
+  id        Int      @id @default(autoincrement())
+  amount    Float
+  date      DateTime
+  vendorId  Int?
+  vendor    Vendor?   @relation(fields: [vendorId], references: [id])
+  type      TransactionType
+}
+
+model VendorPattern {
+  id        Int     @id @default(autoincrement())
+  pattern   String  // Regex string to match vendor names
+  vendorId  Int
+  vendor    Vendor  @relation(fields: [vendorId], references: [id])
+}
+
+model Credit {
+  id          Int       @id @default(autoincrement())
+  amount      Float
+  date        DateTime
+  description String?
+  recurring   Boolean   @default(false)
+  recurrenceInterval String? // e.g. "WEEKLY", "MONTHLY", "YEARLY"
+  recurrenceEndDate DateTime?
+}
+
+enum TransactionType {
+  CREDIT
+  DEBIT
+}

@@ -1,0 +1,162 @@
+[
+  {
+    "id": 2,
+    "pattern": "^holiday\\s+stations?",
+    "vendorId": 1
+  },
+  {
+    "id": 3,
+    "pattern": "^target",
+    "vendorId": 10
+  },
+  {
+    "id": 4,
+    "pattern": "^wal[-\\s]?mart",
+    "vendorId": 3
+  },
+  {
+    "id": 5,
+    "pattern": "^(amazon|amzn)",
+    "vendorId": 2
+  },
+  {
+    "id": 6,
+    "pattern": "^mcdonald",
+    "vendorId": 26
+  },
+  {
+    "id": 7,
+    "pattern": "^playstation",
+    "vendorId": 43
+  },
+  {
+    "id": 8,
+    "pattern": "taco\\s?bell",
+    "vendorId": 20
+  },
+  {
+    "id": 9,
+    "pattern": "peacock",
+    "vendorId": 28
+  },
+  {
+    "id": 10,
+    "pattern": "starbucks",
+    "vendorId": 13
+  },
+  {
+    "id": 11,
+    "pattern": "^cenex",
+    "vendorId": 78
+  },
+  {
+    "id": 12,
+    "pattern": "^simonson",
+    "vendorId": 15
+  },
+  {
+    "id": 13,
+    "pattern": "^aldi",
+    "vendorId": 19
+  },
+  {
+    "id": 14,
+    "pattern": "minecraft",
+    "vendorId": 29
+  },
+  {
+    "id": 15,
+    "pattern": "netflix",
+    "vendorId": 4
+  },
+  {
+    "id": 16,
+    "pattern": "taco\\s*john'?s?",
+    "vendorId": 8
+  },
+  {
+    "id": 17,
+    "pattern": "\\bmax\\b",
+    "vendorId": 16
+  },
+  {
+    "id": 18,
+    "pattern": "pizza\\s*hut",
+    "vendorId": 17
+  },
+  {
+    "id": 19,
+    "pattern": "steam",
+    "vendorId": 21
+  },
+  {
+    "id": 20,
+    "pattern": "home\\s*depot",
+    "vendorId": 22
+  },
+  {
+    "id": 21,
+    "pattern": "lueken'?s",
+    "vendorId": 25
+  },
+  {
+    "id": 22,
+    "pattern": "howg'?s",
+    "vendorId": 30
+  },
+  {
+    "id": 23,
+    "pattern": "youtube",
+    "vendorId": 35
+  },
+  {
+    "id": 24,
+    "pattern": "laporte\\s*grocery",
+    "vendorId": 37
+  },
+  {
+    "id": 25,
+    "pattern": "splash\\s*xpress",
+    "vendorId": 39
+  },
+  {
+    "id": 26,
+    "pattern": "applebee'?s",
+    "vendorId": 41
+  },
+  {
+    "id": 27,
+    "pattern": "hulu",
+    "vendorId": 47
+  },
+  {
+    "id": 28,
+    "pattern": "burger\\s*king",
+    "vendorId": 54
+  },
+  {
+    "id": 29,
+    "pattern": "dunham'?s?",
+    "vendorId": 67
+  },
+  {
+    "id": 30,
+    "pattern": "t\\s*j\\s*maxx",
+    "vendorId": 80
+  },
+  {
+    "id": 31,
+    "pattern": "sanford.*cafeteria",
+    "vendorId": 96
+  },
+  {
+    "id": 32,
+    "pattern": "bemidji\\s*theat(er|re)",
+    "vendorId": 42
+  },
+  {
+    "id": 33,
+    "pattern": "disney\\s*(\\+|plus)",
+    "vendorId": 45
+  }
+]
